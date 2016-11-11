@@ -10,7 +10,7 @@ The objective of this repository is to test an architecture for self-experimenti
 
 ## What is ROS?
 
-
+## Setup
 Research environment and setup
 System:
 * Turtlebot 2 from Yujn Robotics
