@@ -12,7 +12,7 @@ The objective of this repository is to test an architecture for self-experimenti
 
 ## Setup
 Research environment and setup
-System:
+### System:
 * Turtlebot 2 from Yujn Robotics
 * ROS Indigo full installation in both computers
 * Linux 14.04 LTS running on a Lenovo laptop
@@ -23,9 +23,16 @@ System:
    - 8 GB 1867 MHz DDR3
    - Virtual Machine: Parallels 12
 
+### Installation
 Some requirements for the installation of the whole system
-* Turtlebot complete installation http://wiki.ros.org/Robots/TurtleBot
-* Pocketsphinx package with its dependencies http://wiki.ros.org/pocketsphinx
+* Turtlebot complete installation. See the following websites
+   - http://wiki.ros.org/Robots/TurtleBot
+   - http://learn.turtlebot.com/
+* Pocketsphinx package with its dependencies. Some important links:
+   - http://wiki.ros.org/pocketsphinx
+   - http://jokla.me/robotics/speech-recognition-ros/
+   - http://wiki.ros.org/pocketsphinx
+   - http://www.speech.cs.cmu.edu/tools/lmtool.html
    - I also had to run: `sudo apt-get install gstreamer0.10-gconf` 
 * Python 2.7.x
    - Pip tools
@@ -39,8 +46,38 @@ Some requirements for the installation of the whole system
      `sudo pip install -U scikit-learn`
 
    - OpenCV libraries (should be installed with the full turtlebot installation but it is nice to check)
-   
+  
 
-Known issues:
+### Some additional configuration steps
+
+Configure the .bashrc file. This step is well described in the turtlebot wiki, but I am listing just for completeness
+
+Sourcing ROS setup and you catking workspace.
+
+`source /opt/ros/indigo/setup.bash`
+
+`source ~/david_ws/devel/setup.bash`
+
+If you are using everything on the same computer (Simulation)`
+
+`export ROS_MASTER_URI=http://localhost:11311`
+
+`export ROS_HOSTNAME=localhost`
+
+`export TURTLEBOT_3D_SENSOR=kinect`
+
+For one basestation and one computer. Also configure your router to assign reserved dhcp ips to all computers involved
+
+`export ROS_MASTER_URI=http://192.168.1.147:11311`
+
+`export ROS_HOSTNAME=192.168.1.171`
+
+`export TURTLEBOT_3D_SENSOR=asus_xtion_pro`
+
+Maps. This is the map path:
+
+`export TURTLEBOT_MAP_FILE=~/david_ws/src/tb_self_experimentation/misc/maps/jupiter_room457.yaml`
+
+# Known issues:
 * The gazebo simulator for the virtual machine does not work properly
 * The lenovo computer internal microphone is really bad
