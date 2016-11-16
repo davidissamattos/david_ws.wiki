@@ -27,6 +27,11 @@ Some requirements for the installation of the whole system
 * Turtlebot complete installation http://wiki.ros.org/Robots/TurtleBot
 * Pocketsphinx package with its dependencies http://wiki.ros.org/pocketsphinx
    - I also had to run: sudo apt-get install gstreamer0.10-gconf 
+* Python 2.7.x
+   - Pip tools
+   - Numpy, scipy, scikit-learn (for Machine Learning algorithms)
+   - OpenCV libraries (should be installed with the full turtlebot installation but it is nice to check)
+   
 
 Known issues:
 * The gazebo simulator for the virtual machine does not work properly
