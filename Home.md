@@ -33,7 +33,9 @@ Some requirements for the installation of the whole system
        - To install scikit-learn:
 
      `sudo apt-get install libatlas-base-dev gfortran build-essential gfortran libatlas-base-dev python-pip python-dev python-numpy python-scipy`
+
      `sudo pip install --upgrade pip`
+     
      `sudo pip install -U scikit-learn`
 
    - OpenCV libraries (should be installed with the full turtlebot installation but it is nice to check)
