@@ -47,6 +47,7 @@ Some requirements for the installation of the whole system
 
    - OpenCV libraries (should be installed with the full turtlebot installation but it is nice to check)
   
+   - web.py `sudo pip install web.py`. This is used for the jsonserver.py node. This node publishes JSON messages consumed a visualizer interface. Alternatives: rosbridge and rosjs (probably the best choice).ss
 
 ### Some additional configuration steps
 
