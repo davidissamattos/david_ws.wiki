@@ -77,7 +77,7 @@ For one basestation and one computer. Also configure your router to assign reser
 
 Maps. This is the map path:
 
-`export TURTLEBOT_MAP_FILE=~/david_ws/src/tb_self_experimentation/misc/maps/jupiter_room457.yaml`
+`export TURTLEBOT_MAP_FILE=~/david_ws/src/tb_approach/misc/maps/jupiter_room457.yaml`
 
 # Known issues:
 * The gazebo simulator for the virtual machine does not work properly
